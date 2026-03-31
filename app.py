@@ -221,4 +221,4 @@ fig_active_trend = px.line(
 st.plotly_chart(fig_active_trend, use_container_width=True)
 
 st.markdown("---")
-st.caption("Built with Python, Streamlit, Pandas, and Plotly.")
+st.caption("Made by Ankit Nair, Built with Python, Streamlit, Pandas, and Plotly.")
